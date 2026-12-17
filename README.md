@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Goda
 
-I'm a Flutter developer working with AI. I build apps with Flutter and Dart.
+ Flutter developer working with AI. build apps with Flutter and Dart.
 
 ## Projects
 
