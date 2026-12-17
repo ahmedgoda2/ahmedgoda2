@@ -4,11 +4,12 @@
 
 ## Projects
 
-- [Quiz App](https://github.com/ahmedgoda2/quiz_app): a timed quiz in English and Arabic, with topics, difficulty levels and your own questions.
+- [Invoice Reader](https://github.com/ahmedgoda2/invoice_reader): reads an invoice photo or PDF with Claude, then checks the arithmetic. [Try it](https://ahmedgoda2.github.io/invoice_reader/)
+- [Quiz App](https://github.com/ahmedgoda2/quiz_app): a timed quiz in English and Arabic, with topics, difficulty levels and your own questions. [Try it](https://ahmedgoda2.github.io/quiz_app/)
 
 ## Tools
 
-Flutter, Dart, Git and AI coding tools.
+Flutter, Dart, the Claude API, Git and AI coding tools.
 
 ## Contact
 
