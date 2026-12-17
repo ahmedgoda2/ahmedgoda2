@@ -4,6 +4,7 @@
 
 ## Projects
 
+- [Export office app](https://github.com/ahmedgoda2/export_office_showcase): follows an office's shipments and makes their invoices and papers. Pictures only, as the code is private.
 - [Invoice Reader](https://github.com/ahmedgoda2/invoice_reader): reads an invoice photo or PDF with Claude, then checks the arithmetic. [Try it](https://ahmedgoda2.github.io/invoice_reader/)
 - [Quiz App](https://github.com/ahmedgoda2/quiz_app): a timed quiz in English and Arabic, with topics, difficulty levels and your own questions. [Try it](https://ahmedgoda2.github.io/quiz_app/)
 
