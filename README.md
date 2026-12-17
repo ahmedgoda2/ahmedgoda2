@@ -9,3 +9,8 @@ I'm a Flutter developer working with AI. I build apps with Flutter and Dart.
 ## Tools
 
 Flutter, Dart, Git and AI coding tools.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/ahmed-goda-a20a99186)
+- [Facebook](https://www.facebook.com/ahmedgoda990)
